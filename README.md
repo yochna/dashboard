@@ -7,7 +7,7 @@ The Intelligent Rupee Asset Ledger
 FinOS is a high-performance, responsive finance dashboard built to help users track transactions, visualize spending patterns, and manage assets with a professional-grade interface.
 
 🚀 Live Demo
-Link: [Insert your Vercel/Netlify link here]
+Link: dashboard-ecru-three-56.vercel.app
 
 ✨ Core Features
 1. Unified Financial Dashboard
@@ -56,7 +56,7 @@ Component Modularity: The UI is split into specialized "Views" and reusable "Sta
 Clone the repo:
 
 Bash
-git clone https://github.com/YOUR_USERNAME/finos-india.git
+git clone https://github.com/YOUR_USERNAME/dashboard.git
 Install dependencies:
 
 Bash
